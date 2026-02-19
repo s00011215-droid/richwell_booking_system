@@ -1,0 +1,7 @@
+{
+  "name": "Hong Kong TCM Smart Booking System",
+  "description": "A high-end, mobile-first clinic management and booking platform tailored for Traditional Chinese Medicine clinics in Hong Kong, featuring multi-language support, resource management, and local payment integration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
